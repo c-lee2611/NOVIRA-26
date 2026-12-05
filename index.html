@@ -124,10 +124,71 @@
              Insert your graph directly in this HTML file (for example, with an inline SVG chart),
              so that all project content remains in the four provided files.
              Do not use AI to write or interpret your scientific conclusion. -->
-        <div class="graph-placeholder">
-          <strong>INSERT YOUR SCIENTIFIC GRAPH HERE</strong>
-          <span>Insert a graph showing the key result discussed in your final conclusion. Replace this placeholder with the graph before publication.</span>
-        </div>
+        <div class="panel">
+  <h3>Hospitalization rates by baseline risk</h3>
+
+  <svg viewBox="0 0 760 300"
+       width="100%"
+       role="img"
+       aria-label="Grouped bar chart comparing hospitalization rates for AVX-7 and Standard care across three baseline risk groups">
+
+    <!-- Grid lines and vertical axis -->
+    <g stroke="#dbe5e9" stroke-width="1">
+      <line x1="90" y1="40" x2="700" y2="40"/>
+      <line x1="90" y1="85" x2="700" y2="85"/>
+      <line x1="90" y1="130" x2="700" y2="130"/>
+      <line x1="90" y1="175" x2="700" y2="175"/>
+      <line x1="90" y1="220" x2="700" y2="220"/>
+    </g>
+
+    <!-- Y-axis labels -->
+    <g fill="#617382" font-size="12" text-anchor="end">
+      <text x="78" y="224">0%</text>
+      <text x="78" y="179">20%</text>
+      <text x="78" y="134">40%</text>
+      <text x="78" y="89">60%</text>
+      <text x="78" y="44">80%</text>
+    </g>
+
+    <!-- Bars: Low risk -->
+    <rect x="155" y="214.15" width="42" height="5.85" fill="#237892"/>
+    <rect x="205" y="199.53" width="42" height="20.47" fill="#bd6b3b"/>
+
+    <!-- Bars: Moderate risk -->
+    <rect x="355" y="182.88" width="42" height="37.12" fill="#237892"/>
+    <rect x="405" y="154.53" width="42" height="65.47" fill="#bd6b3b"/>
+
+    <!-- Bars: High risk -->
+    <rect x="555" y="104.58" width="42" height="115.42" fill="#237892"/>
+    <rect x="605" y="65.65" width="42" height="154.35" fill="#bd6b3b"/>
+
+    <!-- Values -->
+    <g fill="#253b4d" font-size="12" text-anchor="middle">
+      <text x="176" y="205">2.6%</text>
+      <text x="226" y="191">9.1%</text>
+      <text x="376" y="175">16.5%</text>
+      <text x="426" y="147">29.1%</text>
+      <text x="576" y="97">51.3%</text>
+      <text x="626" y="58">68.6%</text>
+    </g>
+
+    <!-- Category labels -->
+    <g fill="#253b4d" font-size="13" text-anchor="middle">
+      <text x="201" y="244">Low</text>
+      <text x="401" y="244">Moderate</text>
+      <text x="601" y="244">High</text>
+    </g>
+
+    <!-- Legend -->
+    <rect x="225" y="267" width="13" height="13" fill="#237892"/>
+    <text x="244" y="278" fill="#253b4d" font-size="12">AVX-7</text>
+
+    <rect x="355" y="267" width="13" height="13" fill="#bd6b3b"/>
+    <text x="374" y="278" fill="#253b4d" font-size="12">
+      Standard care
+    </text>
+  </svg>
+</div>
         <figcaption>Key study finding · Students will add their graph here</figcaption>
       </figure>
     </section>
